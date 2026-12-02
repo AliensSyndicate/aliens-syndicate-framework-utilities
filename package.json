@@ -1,0 +1,32 @@
+{
+  "name": "@aliens-syndicate/utilities",
+  "version": "0.1.0",
+  "description": "Utility classes for Aliens, the AI-era front-end framework: write .style with Tailwind CSS names like flex gap-4 md:flex-row.",
+  "license": "MIT",
+  "author": "Aliens Syndicate",
+  "type": "module",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "index.mjs"
+  ],
+  "engines": {
+    "node": ">=22.13"
+  },
+  "keywords": [
+    "aliens",
+    "style",
+    "css",
+    "utilities",
+    "tailwind"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AliensSyndicate/aliens-syndicate-utilities.git"
+  },
+  "homepage": "https://github.com/AliensSyndicate/aliens-syndicate-utilities#readme",
+  "publishConfig": {
+    "access": "public"
+  }
+}
