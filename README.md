@@ -1,5 +1,37 @@
 # @aliens-syndicate/utilities
 
+> **Pacote opcional do [Aliens Framework](https://github.com/AliensSyndicate/aliens-syndicate-framework-core).** Classes utilitárias: escreva `.style` com nomes do Tailwind CSS, como `flex gap-4 md:flex-row`.
+
+| | |
+|---|---|
+| **Pacote npm** | [`@aliens-syndicate/utilities`](https://www.npmjs.com/package/@aliens-syndicate/utilities) |
+| **Repositório** | [`aliens-syndicate-framework-utilities`](https://github.com/AliensSyndicate/aliens-syndicate-framework-utilities) |
+| **Versão** | 0.1.1 |
+| **Licença** | MIT (arquivo [LICENSE](LICENSE)) |
+| **Requer** | Node.js >=22.13 e um projeto Aliens |
+| **Depende de** | nenhum outro pacote do escopo |
+| **Compatível com o Core** | `@aliens-syndicate/core` >=0.2.0 (a faixa é revisada a cada release) |
+
+## Instalação opcional
+
+O Core **não** instala este pacote. Num projeto Aliens, use o CLI (que escreve a linha no `.config` e instala):
+
+```sh
+aliens add utilities
+```
+
+Ou instale sozinho:
+
+```sh
+npm install @aliens-syndicate/utilities
+```
+
+Sobre este repositório: [CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md) · [CHANGELOG.md](CHANGELOG.md). A documentação pública navegável fica no site oficial do Framework (repositório [`aliens-syndicate-framework-site`](https://github.com/AliensSyndicate/aliens-syndicate-framework-site)).
+
+> O restante deste README é a documentação técnica do pacote, mantida junto do código. A tradução para o inglês e a divisão em `docs/` estão previstas e ainda não foram feitas.
+
+---
+
 The utility classes of [Aliens](https://github.com/AliensSyndicate/aliens-syndicate-framework), the AI-era front-end framework.
 
 Aliens reads plain CSS by default: inside a `.style` selector, every line is a `property: value` declaration. This package is optional. A project that installs it and declares it in `.config` can also write lines of utilities, with the same names as Tailwind CSS v4.
